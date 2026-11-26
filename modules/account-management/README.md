@@ -1,4 +1,4 @@
-# NewRelic Dashboards Terraform Module 
+# NewRelic Account Management Terraform Module 
 
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
